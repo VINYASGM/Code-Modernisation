@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+
+# Secrets & Environment Files
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.secret
+*credentials*.json
+secrets/
+
+# Cache & Build outputs
+.antigravity/.cache/
+graphify-out/
+dist/
+build/
+
+# Temporary / Scratch Tests & Coverage
+tests/temp/
+tests/temp-*/
+tests/test-prd.json
+*.local.test.*
+coverage/
+.nyc_output/
+
+# Generated Task & Worktree Artifacts
+prd.json
+*.bak
+*.tmp
+*.orig
+
+# Obsidian Local Workspace State (keep app.json & graph.json)
+docs/**/.obsidian/workspace*.json
+docs/**/.obsidian/cache
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS Files
+.DS_Store
+Thumbs.db

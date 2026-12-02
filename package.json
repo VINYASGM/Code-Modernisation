@@ -1,0 +1,21 @@
+{
+  "name": "code-modernisation",
+  "version": "1.0.0",
+  "description": "Code Modernisation workspace with Memory Substrate and Antigravity Safety Guardrails",
+  "main": "index.js",
+  "bin": {
+    "graphify": "./scripts/graphify-cli.js"
+  },
+  "scripts": {
+    "graphify": "node ./scripts/graphify-cli.js",
+    "test": "node ./tests/test-hooks.js"
+  },
+  "keywords": [
+    "antigravity",
+    "graphify",
+    "obsidian",
+    "guardrails"
+  ],
+  "author": "",
+  "license": "ISC"
+}
