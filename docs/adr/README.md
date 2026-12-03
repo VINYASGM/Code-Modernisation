@@ -20,6 +20,13 @@ Autonomous agents consume significant context windows when reading raw codebases
 | [[0004-antigravity-knowledge-injection\|ADR-0004]] | Antigravity Knowledge Injection & Anti-Hallucination Policy | Accepted | 2026-09-12 |
 | [[0005-behavioral-skills-suite\|ADR-0005]] | Comprehensive Behavioral Skills Suite (Workflow & Cognitive Discipline) | Accepted | 2026-09-12 |
 | [[0006-coderabbit-review-gates-remediation\|ADR-0006]] | CodeRabbit Review Gates, Automated PR Dispatch & Autonomous Remediation Pass | Accepted | 2026-09-12 |
+| [[0007-domain-specialized-staged-modernization\|ADR-0007]] | Domain-Specialized Semantic Cores, Staged Parity-Then-Refactor & Human-Gated Modernization | Accepted | 2026-12-03 |
+| [[0008-neuro-symbolic-control-plane-and-cartridges\|ADR-0008]] | Neuro-Symbolic Control Plane, Workload Fitness Gate, Dual Cartridges & Diamond Verification | Accepted | 2026-12-03 |
+| [[0009-dual-surface-ux-and-ai-discipline\|ADR-0009]] | Dual-Surface UX Architecture & AI Discipline Allocation | Accepted | 2026-12-03 |
+| [[0010-semantic-constraints-legal-oracles-and-reliability\|ADR-0010]] | Semantic Fidelity Constraints, Legal Oracle Channels, Governed Data Classes & Non-Destructive Reliability | Accepted | 2026-12-03 |
+| [[0011-security-compliance-wcag-and-concentric-strategy\|ADR-0011]] | Security Sovereignty, 9-Framework Regulatory Alignment, WCAG 2.2 AA & Concentric Strategy (C -> B -> A + D) | Accepted | 2026-12-03 |
+| [[0012-stage1-tech-stack-and-monorepo-topology\|ADR-0012]] | Stage 1 PoC Tech Stack, Offline Sandbox Toolchain & Monorepo Topology | Accepted | 2026-12-03 |
+| [[0013-stage1-implementation-pins-and-ci-matrix\|ADR-0013]] | Stage 1 Implementation Pins, Offline Asset Caching & CI Matrix | Accepted | 2026-12-03 |
 
 ---
 

@@ -1,25 +1,16 @@
 # Project State
 
-## Current Phase: Workspace Bootstrap Complete — Ready for Code Modernisation Definition
-**Last Updated**: 2026-12-02
+## Current Phase: Phase 3 — Contract-First Design & Task Breakdown (Stage 1 Stack & Pins Locked in ADR-0012 / ADR-0013)
+**Last Updated**: 2026-12-03
 
 ### Status Overview
-- **Governance Documents**: Initialized [`PRD.md`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/PRD.md), [`TRD.md`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/TRD.md), [`Architecture.md`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/Architecture.md), [`ToDo.md`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/ToDo.md), [`State.md`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/State.md), and [`context.md`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/context.md) for **Code Modernisation**.
-- **Hook Configuration**: Active in [`.antigravity/hooks.json`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/.antigravity/hooks.json) and mirrored in [`.agents/hooks.json`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/.agents/hooks.json).
-- **Hook Handlers**:
-  - [`.antigravity/scripts/branch-guard.js`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/.antigravity/scripts/branch-guard.js)
-  - [`.antigravity/scripts/shell-sandbox.js`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/.antigravity/scripts/shell-sandbox.js)
-  - [`.antigravity/scripts/lint-enforcer.js`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/.antigravity/scripts/lint-enforcer.js)
-  - [`.antigravity/scripts/knowledge-injector.js`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/.antigravity/scripts/knowledge-injector.js)
-  - [`.antigravity/scripts/open-pr-on-goal.js`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/.antigravity/scripts/open-pr-on-goal.js)
-- **Behavioral Skills Suite (9 Skills)**: Declared in [`.agents/skills.json`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/.agents/skills.json) and located in [`.agents/skills/`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/.agents/skills/).
-- **CodeRabbit Integration & Review Gates**: [`.coderabbit.yaml`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/.coderabbit.yaml), [`.github/workflows/coderabbit.yml`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/.github/workflows/coderabbit.yml), [`.antigravity/scripts/parse-coderabbit-review.js`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/.antigravity/scripts/parse-coderabbit-review.js).
-- **Memory Substrate**:
-  - Obsidian ADR Vault: [`docs/adr/`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/docs/adr/) (ADR-0001 through ADR-0006).
-  - Codebase Topology: [`.antigravity/graph.json`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/.antigravity/graph.json) (174 AST nodes, 240 edges, 13 communities).
-  - Obsidian Architecture Notes: [`docs/architecture/`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/docs/architecture/) (187 notes + `graph.canvas`).
-  - CLI Bridge: [`scripts/graphify-cli.js`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/scripts/graphify-cli.js) and [`package.json`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/package.json).
-- **Verification**:
-  - Hook test suite (`npm test`): 52 / 52 passing.
-  - Graphify regeneration: succeeded (174 AST nodes, 240 edges, 187 Obsidian notes).
-  - Git repository initialized on `main` with baseline setup commit.
+- **Full Product Discovery, Compliance & Tech Stack Specification Complete**:
+  - **Concentric Strategy (`C -> B -> A + D`)**: Foundation-first on Deterministic Grounding + MCP (**C**) and Behavior-First Verification Diamond (**B**), powering End-to-End Automation (**A**) and Dual Vertical Cartridges (**D**), avoiding Direction E services-competitor conflict with GSIs.
+  - **Tenets, Pillars & Stakeholders**: `5` tenets, `6` pillars, `30/25/20/15/10` weights, `8` stakeholder segments, `6` personas, `8` journeys (`J1`–`J8`), `14` capability domains.
+  - **UX & Accessibility**: Dual-Surface Model (Web + IDE/CLI), `6` conceptual UI trust components, and **WCAG 2.2 AA / Section 508** parity (keyboard-navigable Dependency Tree/Table, non-color-only shapes+icons+labels, ARIA live regions).
+  - **Security, IP & 2026 Compliance**: Sovereign/air-gapped deployment + contractual zero-retention/zero-training, ephemeral network-isolated NHI agent sandboxes, pre-merge SAST/SCA/SBOM/container gates, clean-room IP macro quarantine, and **9 regulatory frameworks** (EU DORA, EU AI Act, UK FCA/PRA, SOX ITGC, PCI-DSS v4.0, FedRAMP 20x 46 KSIs, India RBI/IRDAI/DPDP/CERT-In, NASA-STD-7009/DO-178C with candid non-DO-330 disclosure, ISO 42001/NIST AI RMF).
+  - **Stage 1 PoC Tech Stack & Implementation Pins Locked (`ADR-0012`, `ADR-0013`)**: `COBOL -> Go 1.27` slice (Stage 2–4 stacks deferred behind Python `Protocol` boundaries); `engine/` (`Python 3.13` + `uv` + `FastAPI` + `Typer`/`Rich` + stdlib `sqlite3` WAL + `z3-solver` + `tree-sitter-language-pack` prefetched `cobol` + `rfc8785` + `mcp` + `ruff`/`basedpyright`/`pytest`/`hypothesis`, `[cloud]`/`[pii-nlp]` optional extras, `stderr` JSON logging); hardened `--network=none` Docker images (`debian:trixie-slim` `gnucobol3` `3.2-3`, `golang:1.27-trixie` `go-sandbox`, `security-gate`) via `subprocess` CLI driver; `runtime/go/` (`cockroachdb/apd/v3` + zero-`unsafe`/zero-float `cobolrt`); `web/` (`React 19 + TS + Vite` + `Tailwind v4` + `React Aria Components` + `Zustand v5` + `lucide-react` + `@fontsource-variable` + `TanStack Table` + `@xyflow/react` + `CodeMirror 6` + `openapi-typescript`/`openapi-fetch`); `replay`/`offline_null` default + integer microdollar FinOps (`contracts/pricing.json`); RFC 8785 JCS + DSSE Ed25519 receipts; CI matrix + offline contract drift gate.
+- **Governance & ADR Documents Updated**:
+  - [`PRD.md`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/PRD.md), [`TRD.md`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/TRD.md), [`Architecture.md`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/Architecture.md), [`ToDo.md`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/ToDo.md), [`State.md`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/State.md), [`context.md`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/context.md)
+  - [`docs/adr/0007-domain-specialized-staged-modernization.md`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/docs/adr/0007-domain-specialized-staged-modernization.md) through [`docs/adr/0013-stage1-implementation-pins-and-ci-matrix.md`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/docs/adr/0013-stage1-implementation-pins-and-ci-matrix.md) (indexed in [`docs/adr/README.md`](file:///c:/Users/Vinyas%20G%20M/OneDrive/Desktop/Code%20Modernisation/docs/adr/README.md))
+- **Application Source Code**: None written yet (next: create `feature/stage1-cobol-go-slice`, define `design-an-interface` contracts, scaffold monorepo, and build the first COBOL->Go vertical slice).
