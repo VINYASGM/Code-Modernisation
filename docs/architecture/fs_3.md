@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/graphify-cli.js"
 type: "code"
-community: "Community 11"
+community: "Community 27"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_27
 ---
 
 # fs
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[graphify-cli.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_27

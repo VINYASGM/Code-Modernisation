@@ -1,12 +1,12 @@
 ---
 source_file: ".antigravity/settings.json"
 type: "code"
-community: "Community 5"
+community: "Community 12"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_12
 ---
 
 # planningPolicy
@@ -19,4 +19,4 @@ tags:
 - [[requireGraphTopologyQuery_1]] - `contains` [EXTRACTED]
 - [[secondaryContextSource_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_12

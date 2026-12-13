@@ -1,12 +1,12 @@
 ---
 source_file: ".antigravity/scripts/branch-guard.js"
 type: "code"
-community: "Community 0"
+community: "Community 4"
 location: "L58"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_0
+  - community/Community_4
 ---
 
 # findSensitiveFiles()
@@ -17,4 +17,4 @@ tags:
 - [[findTrackedSensitiveFiles()]] - `calls` [EXTRACTED]
 - [[isSensitiveFile()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_0
+#graphify/code #graphify/INFERRED #community/Community_4

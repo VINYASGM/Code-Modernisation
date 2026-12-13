@@ -1,5 +1,15 @@
 # Dependencies
 node_modules/
+.venv/
+*.egg-info/
+
+# Python / Engine Caches & Local Data
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.veriflow-data/
 
 # Secrets & Environment Files
 .env

@@ -1,22 +1,40 @@
 ---
 type: community
-cohesion: 0.38
-members: 7
+cohesion: 0.08
+members: 25
 ---
 
 # Community 11
 
-**Cohesion:** 0.38 - loosely connected
-**Members:** 7 nodes
+**Cohesion:** 0.08 - loosely connected
+**Members:** 25 nodes
 
 ## Members
-- [[fs_3]] - code - scripts/graphify-cli.js
-- [[graphify-cli.js]] - code - scripts/graphify-cli.js
-- [[main()_6]] - code - scripts/graphify-cli.js
-- [[parseArgs()]] - code - scripts/graphify-cli.js
-- [[path_6]] - code - scripts/graphify-cli.js
-- [[runPython()]] - code - scripts/graphify-cli.js
-- [[{ spawnSync }]] - code - scripts/graphify-cli.js
+- [[$schema]] - code - .agents/settings.json
+- [[.agentssettings.json]] - code - .agents/settings.json
+- [[autoRemediation]] - code - .agents/settings.json
+- [[automatedReviewEngine]] - code - .agents/settings.json
+- [[automatedReviewer]] - code - .agents/settings.json
+- [[baseBranch]] - code - .agents/settings.json
+- [[configPath]] - code - .agents/settings.json
+- [[disallowHallucinatedDependencies]] - code - .agents/settings.json
+- [[enabled]] - code - .agents/settings.json
+- [[enforceSurgicalEdits]] - code - .agents/settings.json
+- [[enforceTdd]] - code - .agents/settings.json
+- [[goalPolicy]] - code - .agents/settings.json
+- [[instructions_1]] - code - .agents/settings.json
+- [[instructions]] - code - .agents/settings.json
+- [[knowledgeSources]] - code - .agents/settings.json
+- [[name]] - code - .agents/settings.json
+- [[openPrOnExhaustion]] - code - .agents/settings.json
+- [[parserScript]] - code - .agents/settings.json
+- [[planningPolicy]] - code - .agents/settings.json
+- [[primaryContextSource]] - code - .agents/settings.json
+- [[requireGraphTopologyQuery]] - code - .agents/settings.json
+- [[reviewGate]] - code - .agents/settings.json
+- [[secondaryContextSource]] - code - .agents/settings.json
+- [[taskPrefix]] - code - .agents/settings.json
+- [[version]] - code - .agents/settings.json
 
 ## Live Query (requires Dataview plugin)
 

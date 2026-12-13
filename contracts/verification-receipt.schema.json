@@ -1,0 +1,347 @@
+{
+  "$defs": {
+    "Ed25519SignatureEnvelope": {
+      "properties": {
+        "algorithm": {
+          "const": "Ed25519",
+          "default": "Ed25519",
+          "title": "Algorithm",
+          "type": "string"
+        },
+        "payloadSha256": {
+          "title": "Payloadsha256",
+          "type": "string"
+        },
+        "publicKeyFingerprint": {
+          "title": "Publickeyfingerprint",
+          "type": "string"
+        },
+        "publicKeyPem": {
+          "title": "Publickeypem",
+          "type": "string"
+        },
+        "signatureBase64": {
+          "title": "Signaturebase64",
+          "type": "string"
+        },
+        "signedAt": {
+          "title": "Signedat",
+          "type": "string"
+        },
+        "signerIdentity": {
+          "title": "Signeridentity",
+          "type": "string"
+        }
+      },
+      "required": [
+        "signedAt",
+        "signerIdentity",
+        "publicKeyPem",
+        "publicKeyFingerprint",
+        "payloadSha256",
+        "signatureBase64"
+      ],
+      "title": "Ed25519SignatureEnvelope",
+      "type": "object"
+    },
+    "ReceiptArtefacts": {
+      "properties": {
+        "copybookFile": {
+          "title": "Copybookfile",
+          "type": "string"
+        },
+        "copybookSha256": {
+          "title": "Copybooksha256",
+          "type": "string"
+        },
+        "sourceFile": {
+          "title": "Sourcefile",
+          "type": "string"
+        },
+        "sourceSha256": {
+          "title": "Sourcesha256",
+          "type": "string"
+        },
+        "targetFile": {
+          "title": "Targetfile",
+          "type": "string"
+        },
+        "targetRevision": {
+          "enum": [
+            "v1",
+            "v2",
+            "v3"
+          ],
+          "title": "Targetrevision",
+          "type": "string"
+        },
+        "targetSha256": {
+          "title": "Targetsha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "sourceFile",
+        "sourceSha256",
+        "copybookFile",
+        "copybookSha256",
+        "targetFile",
+        "targetRevision",
+        "targetSha256"
+      ],
+      "title": "ReceiptArtefacts",
+      "type": "object"
+    },
+    "ReceiptEd25519Block": {
+      "properties": {
+        "capabilityStatus": {
+          "enum": [
+            "Planned",
+            "In Progress",
+            "Implemented"
+          ],
+          "title": "Capabilitystatus",
+          "type": "string"
+        },
+        "publicKeyFingerprint": {
+          "title": "Publickeyfingerprint",
+          "type": "string"
+        },
+        "signature": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Ed25519SignatureEnvelope"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "signatureStatus": {
+          "enum": [
+            "UNSIGNED",
+            "SIGNED"
+          ],
+          "title": "Signaturestatus",
+          "type": "string"
+        },
+        "signerIdentity": {
+          "title": "Signeridentity",
+          "type": "string"
+        },
+        "verificationNote": {
+          "title": "Verificationnote",
+          "type": "string"
+        }
+      },
+      "required": [
+        "capabilityStatus",
+        "signatureStatus",
+        "signerIdentity",
+        "publicKeyFingerprint",
+        "verificationNote"
+      ],
+      "title": "ReceiptEd25519Block",
+      "type": "object"
+    },
+    "ReceiptRepairProvenance": {
+      "properties": {
+        "attemptsUsed": {
+          "title": "Attemptsused",
+          "type": "integer"
+        },
+        "cobolOracleImmutable": {
+          "const": true,
+          "default": true,
+          "title": "Coboloracleimmutable",
+          "type": "boolean"
+        },
+        "history": {
+          "items": {
+            "$ref": "#/$defs/RepairAttemptRecord"
+          },
+          "title": "History",
+          "type": "array"
+        },
+        "maxAttemptsAllowed": {
+          "title": "Maxattemptsallowed",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "maxAttemptsAllowed",
+        "attemptsUsed",
+        "history"
+      ],
+      "title": "ReceiptRepairProvenance",
+      "type": "object"
+    },
+    "ReceiptVerificationBlock": {
+      "properties": {
+        "comparisonPolicy": {
+          "title": "Comparisonpolicy",
+          "type": "string"
+        },
+        "matches": {
+          "title": "Matches",
+          "type": "integer"
+        },
+        "mismatches": {
+          "title": "Mismatches",
+          "type": "integer"
+        },
+        "passRatio": {
+          "title": "Passratio",
+          "type": "string"
+        },
+        "scopeNote": {
+          "title": "Scopenote",
+          "type": "string"
+        },
+        "vectorsExecuted": {
+          "title": "Vectorsexecuted",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "vectorsExecuted",
+        "matches",
+        "mismatches",
+        "passRatio",
+        "comparisonPolicy",
+        "scopeNote"
+      ],
+      "title": "ReceiptVerificationBlock",
+      "type": "object"
+    },
+    "RepairAttemptRecord": {
+      "properties": {
+        "afterPassCount": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Afterpasscount"
+        },
+        "appliedAt": {
+          "title": "Appliedat",
+          "type": "string"
+        },
+        "attemptNumber": {
+          "title": "Attemptnumber",
+          "type": "integer"
+        },
+        "beforePassCount": {
+          "title": "Beforepasscount",
+          "type": "integer"
+        },
+        "proposalId": {
+          "title": "Proposalid",
+          "type": "string"
+        },
+        "remainingMismatches": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Remainingmismatches"
+        },
+        "ruleId": {
+          "title": "Ruleid",
+          "type": "string"
+        },
+        "state": {
+          "enum": [
+            "applied-pending-rerun",
+            "verified-rerun"
+          ],
+          "title": "State",
+          "type": "string"
+        },
+        "summary": {
+          "title": "Summary",
+          "type": "string"
+        }
+      },
+      "required": [
+        "attemptNumber",
+        "proposalId",
+        "ruleId",
+        "summary",
+        "state",
+        "appliedAt",
+        "beforePassCount"
+      ],
+      "title": "RepairAttemptRecord",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "artefacts": {
+      "$ref": "#/$defs/ReceiptArtefacts"
+    },
+    "ed25519": {
+      "$ref": "#/$defs/ReceiptEd25519Block"
+    },
+    "executionEnvironment": {
+      "title": "Executionenvironment",
+      "type": "string"
+    },
+    "generatedAt": {
+      "title": "Generatedat",
+      "type": "string"
+    },
+    "languagePair": {
+      "title": "Languagepair",
+      "type": "string"
+    },
+    "projectName": {
+      "title": "Projectname",
+      "type": "string"
+    },
+    "repairProvenance": {
+      "$ref": "#/$defs/ReceiptRepairProvenance"
+    },
+    "runId": {
+      "title": "Runid",
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "VERIFIED_SCOPED",
+        "FAILED_MISMATCHES",
+        "REPAIR_EXHAUSTED"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "verification": {
+      "$ref": "#/$defs/ReceiptVerificationBlock"
+    }
+  },
+  "required": [
+    "runId",
+    "projectName",
+    "generatedAt",
+    "languagePair",
+    "executionEnvironment",
+    "status",
+    "artefacts",
+    "verification",
+    "repairProvenance",
+    "ed25519"
+  ],
+  "title": "VerificationReceiptData",
+  "type": "object"
+}
