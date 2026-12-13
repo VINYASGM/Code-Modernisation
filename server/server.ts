@@ -1,7 +1,8 @@
 import { createApp } from './app.ts';
 
+const { app, config, store } = createApp();
+
 async function main() {
-  const { app, config, store } = createApp();
   await store.init();
 
   const server = app.listen(config.port, '0.0.0.0', () => {
@@ -23,7 +24,11 @@ async function main() {
   process.on('SIGTERM', () => shutdown('SIGTERM'));
 }
 
-main().catch((err) => {
-  console.error('[coldboot-backend] failed to start:', err);
-  process.exit(1);
-});
+if (!process.env.VERCEL) {
+  main().catch((err) => {
+    console.error('[coldboot-backend] failed to start:', err);
+    process.exit(1);
+  });
+}
+
+export default app;
