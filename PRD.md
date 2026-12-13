@@ -64,7 +64,7 @@ Five distinct strategic product directions span the solution space:
 * **Accessibility Requirements (WCAG 2.2 AA & Section 508)**:
   * Every C4 dependency graph synchronizes with a full keyboard-navigable **Dependency Structure Tree/Table** with ARIA descriptions.
   * Provenance tiers, hazard badges, and pass/fail states **never rely on color alone** (always pairing distinct shapes/icons + explicit text labels).
-  * Asynchronous agent progress and escalations announce via **ARIA live regions** without disrupting focus.
+  * Asynchronous agent progress, loading transitions, and escalations announce via **ARIA live regions** (`role="status"`, `aria-live="polite"`, `aria-busy="true"`), pair with a Neo-Brutalist `ShadowSkeleton` placeholder view (`@media (prefers-reduced-motion: reduce)` compliant), and enforce a minimum visible duration (`MIN_RUN_INDICATOR_MS = 650` ms) on real test and code runs so running indicators never flash away invisibly.
 
 ---
 
@@ -104,3 +104,8 @@ Five distinct strategic product directions span the solution space:
   2. Initial PoC surface scope (CLI + Web Control Plane MVP vs CLI + interactive dossier first)?
   3. Legacy execution baseline (`cobc` / `gfortran` local/Docker vs capture-replay)?
   4. Market validation assumptions to test: standalone software WTP alongside free AWS Transform; paying TAM for `FORTRAN -> Java/Go` vs `C++/Kokkos`; buyer preference between self-serve tooling and outcome-backed co-delivery.
+
+---
+
+### 11. Stage 1 Workbench Implementation Status (`feature/import-veriflow-workbench`)
+- **J1 & J3 Vertical Slice Active**: The `LOANACC.cbl` / `LOANREC.cpy` -> Go modernization workbench UI (`web/`), `/api/*` control plane (`engine/` Python FastAPI + imported `server/` Express reference), `runtime/go/` zero-float `cobolrt`, Z3 SMT equivalence verifier, Ed25519 signed receipts, and MCP policy-gated tool surface are implemented and wired end-to-end.

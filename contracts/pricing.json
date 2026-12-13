@@ -1,0 +1,31 @@
+{
+  "pricing_version": "2026-12-03.1",
+  "currency": "USD",
+  "unit": "microusd_per_1m_tokens",
+  "models": {
+    "offline_null": {
+      "provider_family": "offline",
+      "input_microusd_per_1m": 0,
+      "output_microusd_per_1m": 0,
+      "cached_input_microusd_per_1m": 0
+    },
+    "replay": {
+      "provider_family": "replay",
+      "input_microusd_per_1m": 0,
+      "output_microusd_per_1m": 0,
+      "cached_input_microusd_per_1m": 0
+    },
+    "gemini-2.5-flash": {
+      "provider_family": "google-genai",
+      "input_microusd_per_1m": 300000,
+      "output_microusd_per_1m": 2500000,
+      "cached_input_microusd_per_1m": 75000
+    },
+    "qwen2.5-coder": {
+      "provider_family": "local-ollama",
+      "input_microusd_per_1m": 0,
+      "output_microusd_per_1m": 0,
+      "cached_input_microusd_per_1m": 0
+    }
+  }
+}

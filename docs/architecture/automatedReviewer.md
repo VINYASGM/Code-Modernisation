@@ -1,12 +1,12 @@
 ---
 source_file: ".agents/settings.json"
 type: "code"
-community: "Community 3"
+community: "Community 11"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_11
 ---
 
 # automatedReviewer
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[goalPolicy]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_11

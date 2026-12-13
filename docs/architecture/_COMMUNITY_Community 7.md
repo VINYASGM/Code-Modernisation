@@ -1,25 +1,44 @@
 ---
 type: community
-cohesion: 0.31
-members: 10
+cohesion: 0.07
+members: 29
 ---
 
 # Community 7
 
-**Cohesion:** 0.31 - loosely connected
-**Members:** 10 nodes
+**Cohesion:** 0.07 - loosely connected
+**Members:** 29 nodes
 
 ## Members
-- [[checkGhCli()]] - code - .antigravity/scripts/open-pr-on-goal.js
-- [[dispatchPr()]] - code - .antigravity/scripts/open-pr-on-goal.js
-- [[getGitBranch()]] - code - .antigravity/scripts/open-pr-on-goal.js
-- [[getLatestCommitMessage()]] - code - .antigravity/scripts/open-pr-on-goal.js
-- [[hasUnpushedCommits()]] - code - .antigravity/scripts/open-pr-on-goal.js
-- [[main()_3]] - code - .antigravity/scripts/open-pr-on-goal.js
-- [[open-pr-on-goal.js]] - code - .antigravity/scripts/open-pr-on-goal.js
-- [[path_3]] - code - .antigravity/scripts/open-pr-on-goal.js
-- [[{ execFileSync }]] - code - .antigravity/scripts/open-pr-on-goal.js
-- [[{ isProtectedBranch, findTrackedSensitiveFiles }]] - code - .antigravity/scripts/open-pr-on-goal.js
+- [[@googlegenai_1]] - concept - server/package.json
+- [[@googlegenai]] - code - server/package.json
+- [[@typesexpress]] - code - server/package.json
+- [[@typesexpress_1]] - concept - server/package.json
+- [[@typesnode]] - code - server/package.json
+- [[@typesnode_1]] - concept - server/package.json
+- [[build]] - code - server/package.json
+- [[dependencies]] - code - server/package.json
+- [[dev]] - code - server/package.json
+- [[devDependencies]] - code - server/package.json
+- [[dotenv_1]] - concept - server/package.json
+- [[dotenv]] - code - server/package.json
+- [[esbuild_1]] - concept - server/package.json
+- [[esbuild]] - code - server/package.json
+- [[express_1]] - concept - server/package.json
+- [[express]] - code - server/package.json
+- [[lint]] - code - server/package.json
+- [[name_3]] - code - server/package.json
+- [[private]] - code - server/package.json
+- [[scripts_1]] - code - server/package.json
+- [[serverpackage.json]] - code - server/package.json
+- [[start]] - code - server/package.json
+- [[test_1]] - code - server/package.json
+- [[tsx]] - code - server/package.json
+- [[tsx_1]] - concept - server/package.json
+- [[type]] - code - server/package.json
+- [[typescript]] - code - server/package.json
+- [[typescript_1]] - concept - server/package.json
+- [[version_3]] - code - server/package.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,10 +46,3 @@ members: 10
 TABLE source_file, type FROM #community/Community_7
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 0]]
-
-## Top bridge nodes
-- [[open-pr-on-goal.js]] - degree 12, connects to 1 community
-- [[main()_3]] - degree 6, connects to 1 community

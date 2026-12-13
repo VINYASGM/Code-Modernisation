@@ -21,18 +21,18 @@
 - [x] Record chosen runtime & stack decision in `ADR-0012`
 - [x] Pin concrete Stage 1 implementation details (Trixie/Go 1.27 Docker bases, `subprocess` driver, SQLite factory + `basedpyright`/`ruff`/`hypothesis`/`rfc8785`, prefetched `tree-sitter-language-pack` `cobol`, Go AST `unsafe`/float guard, React 19/Tailwind v4/Zustand v5/`@fontsource-variable`, deterministic `replay`/microdollar FinOps, CI matrix & drift gates) in `ADR-0013`
 
-### Phase 3: Contract-First Design & Task Breakdown (In Progress — Current Step)
-- [ ] Switch to `feature/stage1-cobol-go-slice`, scaffold monorepo directories, and define strict Stage 1 interface contracts (`design-an-interface`: `SourceFrontend`, `TargetBackend`, `SandboxDriver`, `StateStore`, `contracts/` schemas) following Concentric Sequencing (`C -> B -> A + D`):
-  - **Layer C (Grounding & MCP)**: 5 Governed Information Classes, Isolated Parse Quarantine, Deterministic Knowledge Model (`AST`, `CFG`, `DFG`/`PDG`, `CPG`, compiler flags, SMF telemetry), MCP Query Tools, `WorkloadFitnessVerdict`
-  - **Layer B (Verification & Governance)**: Legal Oracle & Golden Capture Adapter, PII/PCI Masker, `VerificationReceipt`, `ClusteredEquivalenceDiff` (hex/ULP), Z3 SMT proof artifact, `VarianceLedger`, `SoDGateLedger`, 9-Framework Compliance Pack schema
-  - **Layer A + D (Automation & Cartridges)**: Ephemeral Sandbox Runner (NHI scoped), `FinOpsBudget`, SAST/SCA/SBOM Gate, Dual Cartridge Interface (`cartridges/cobol`, `cartridges/fortran`), Canonical Web/IDE Sync API
-- [ ] Formalize Phase 4 vertical-slice tasks into `prd.json` via `to-prd` on a `feature/*` branch
+### Phase 3: Contract-First Design & Task Breakdown (Completed for Stage 1 Slice)
+- [x] Switch to `feature/import-veriflow-workbench`, scaffold monorepo directories (`web/`, `server/`, `engine/`, `runtime/go/`, `corpus/`, `contracts/`), and define strict Stage 1 interface contracts (`SourceFrontend`, `TargetBackend`, `SandboxDriver`, `StateStore`, `contracts/openapi.json`, `contracts/verification-receipt.schema.json`, `contracts/pricing.json`)
+- [ ] Formalize remaining Phase 4 container/CST/WCAG tasks into `prd.json` via `to-prd` on `feature/*`
 
-### Phase 4: Concentric Stage 1 PoC (C -> B -> A + D, 1K–50K LOC, J1 & J3)
-- [ ] Build **Layer C Core**: Deterministic Knowledge Store, Build-Parity Blocker + Isolated Parse Quarantine, Clean-Room Macro Quarantine, Workload Fitness Gate, MCP Query Server
-- [ ] Build **Layer B Core**: Legal Oracle (`GFortran` / `GnuCOBOL 3.2` + offline golden replay), PII/PCI Masker, Diamond Verifier (oracle diff + CPG filter + Z3 SMT on arithmetic kernel + clustered hex/ULP diff), Variance Ledger, Dual-Sign SoD Gates, Clause-to-OCI-Hash Provenance
-- [ ] Build **Layer A + D PoC Slice**: Primary Cartridge + Wave-Scoped Parity Synthesis in Ephemeral Sandbox -> Futile-Cycle-Protected Repair -> Idiomatic Refactoring under Test Lock -> Pre-Merge SAST/SCA/SBOM + OCI build
-- [ ] Build **WCAG 2.2 AA PoC UI & J1 Sandbox**: Non-dismissible Verification Receipt, Tri-Pane Viewer, Semantic Hazard Badges (icon+shape+text), Keyboard-Accessible Dependency Structure Table + ARIA live regions
+### Phase 4: Concentric Stage 1 PoC (C -> B -> A + D, 1K–50K LOC, J1 & J3) — In Progress
+- [x] Import VeriFlow/ColdBoot workbench frontend into `web/`, wire `/api/*` endpoints, and preserve imported Node backend in `server/`
+- [x] Implement production UI loading states across all async workspace views (`HeaderBar`, `StageRail`, `UploadBuildGate`, `ModernizationWorkspace`, `VerificationDock`, `RepairPanel`, `VerificationReceipt`, `McpDrawer`), Neo-Brutalist `ShadowSkeleton` (11 variants, reduced-motion compliant), minimum visible running duration (`MIN_RUN_INDICATOR_MS = 650` ms via `runTiming.ts` / `useRunController.ts` / `workspaceActions.ts` + `AbortSignal` cancellation), and offline TSX Node test harness (`tsxLoader.ts`, `runTiming.test.ts`, `uiLoading.test.ts`)
+- [x] Port Stage 1 `LOANACC` slice into `corpus/loanacc/`, zero-`unsafe`/zero-float `cobolrt` + AST guard into `runtime/go/`, and core backend services (Build-Parity Gate, Dual-Oracle Diamond, `z3-solver` SMT, `rfc8785` + Ed25519 signing/verify, MCP policy gate, SQLite WAL store, FastAPI/Typer) into `engine/`
+- [ ] Complete **Layer C Core**: `tree-sitter-cobol` CST parser, `cobc -E` span map, Clean-Room Macro Quarantine, Workload Fitness Gate, stdio `mcp` SDK transport
+- [ ] Complete **Layer B Core**: Hardened `--network=none` `gnucobol-oracle` / `go-sandbox` Docker containers, PII/PCI Masker, Variance Ledger, Dual-Sign SoD Gates
+- [ ] Complete **Layer A + D PoC Slice**: `cockroachdb/apd/v3` offline cache, pre-merge `security-gate` (`gosec`/`govulncheck`/`syft`/`trivy`)
+- [ ] Upgrade **WCAG 2.2 AA PoC UI**: Migrate to React Aria Components, CodeMirror 6, `@xyflow/react`, TanStack Table, self-hosted fonts, and Playwright + `@axe-core/playwright` gates
 
 ### Phase 5: Stage 2–3 Pilot & Mid-Market Expansion (100K–5M LOC, J2, J4–J8)
 - [ ] Complete Web Control Plane (`<=100–200ms` nav, C4 Canvas `<=15` nodes/zoom + Coupling Meter, Faceted Hybrid Search, Legacy Drift Banner, Variance Drawer) + IDE Extensions (VS Code/IntelliJ) & Git PR Bot

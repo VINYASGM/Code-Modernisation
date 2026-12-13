@@ -1,12 +1,12 @@
 ---
 source_file: ".antigravity/scripts/parse-coderabbit-review.js"
 type: "code"
-community: "Community 1"
+community: "Community 5"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_5
 ---
 
 # extractSeverity()
@@ -16,4 +16,4 @@ tags:
 - [[parseJsonComments()]] - `calls` [EXTRACTED]
 - [[parseMarkdownComments()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_5
